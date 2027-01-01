@@ -1,0 +1,34 @@
+### Imagine a small electronics shop.
+---
+- The shop has hundreds of products, such as keyboards, monitors, laptops and mice.
+- The owner needs software to:
+    - Add new products.
+    - Update product information.
+    - Track available stock.
+    - Record incoming stock.
+    - Record sales or outgoing stock.
+    - Identify products running low.
+    - Search and filter products.
+    - View inventory reports.
+- We will build a Windows desktop application that handles these operations.
+---
+### Core functionality
+---
+- Product management
+    - Add, edit, delete and view products
+- Categories
+    - Organize products
+- Stock management
+    - Add and remove stock
+- Stock history	Record every stock movement
+- Search
+    - Search by product name or ID
+- Filtering
+    - Filter by category and stock status
+- Low-stock alerts
+    - Identify products below minimum quantity
+- Dashboard	Total products, stock value and low-stock count
+- Database
+    - Permanently save information using SQLite
+- Reports
+    - Display inventory summaries and export CSV
